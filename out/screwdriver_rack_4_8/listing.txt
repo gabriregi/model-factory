@@ -1,0 +1,8 @@
+Wall Screwdriver Rack 4 slots 8mm
+
+Print-ready STL (millimetres, Z-up, no supports needed as oriented).
+Overall size: 92 x 21 x 40 mm. Parameters: n=4, hole_d=8.
+Designed parametrically with +0.2 mm clearance on openings; suggested PLA/PETG, 0.2 mm layers, 3-4 walls, 20% infill.
+Digital file only - no physical item is shipped. Please scale 100%.
+
+Tags: screwdriver holder, tool organizer, workshop, wall mount, garage

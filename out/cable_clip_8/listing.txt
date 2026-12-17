@@ -1,0 +1,8 @@
+Desk Cable Clip 8mm cable
+
+Print-ready STL (millimetres, Z-up, no supports needed as oriented).
+Overall size: 27 x 17 x 13 mm. Parameters: cable_d=8.
+Designed parametrically with +0.2 mm clearance on openings; suggested PLA/PETG, 0.2 mm layers, 3-4 walls, 20% infill.
+Digital file only - no physical item is shipped. Please scale 100%.
+
+Tags: cable management, cable clip, desk organizer, cord holder, usb cable

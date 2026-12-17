@@ -1,0 +1,8 @@
+Desk Cable Clip 6mm cable
+
+Print-ready STL (millimetres, Z-up, no supports needed as oriented).
+Overall size: 25 x 15 x 12 mm. Parameters: cable_d=6.
+Designed parametrically with +0.2 mm clearance on openings; suggested PLA/PETG, 0.2 mm layers, 3-4 walls, 20% infill.
+Digital file only - no physical item is shipped. Please scale 100%.
+
+Tags: cable management, cable clip, desk organizer, cord holder, usb cable

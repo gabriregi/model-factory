@@ -1,0 +1,8 @@
+Desk Edge Hook for 22mm desk
+
+Print-ready STL (millimetres, Z-up, no supports needed as oriented).
+Overall size: 45 x 18 x 65 mm. Parameters: thickness=22.
+Designed parametrically with +0.2 mm clearance on openings; suggested PLA/PETG, 0.2 mm layers, 3-4 walls, 20% infill.
+Digital file only - no physical item is shipped. Please scale 100%.
+
+Tags: desk hook, headphone hook, bag hook, desk organizer, clamp hook
